@@ -5,8 +5,14 @@
 <h2 align="center">Hi, I'm Ato 👋</h2>
 
 <p align="center">
+  <strong>Tech lead and software engineer · apps, APIs, automation and applied AI</strong><br>
   Industrial maintenance &amp; software engineer from Galicia, Spain.<br>
   I design and build apps, APIs and automations, and run <a href="https://atolabsofficial.com">Ato Labs</a>, my IT consultancy.
+</p>
+
+<p align="center">
+  📬 <strong>Open to client projects and technical collaborations</strong> through Ato Labs, in Spain or remote, in Spanish or English.<br>
+  <a href="https://atoperez.dev/#contacto"><strong>Get in touch through the contact form »</strong></a>
 </p>
 
 <p align="center">
@@ -57,6 +63,10 @@ Rewritten in December 2026 with current versions, tests, CI and a live demo wher
 ![Make](https://img.shields.io/badge/Make-6D00CC?logo=make&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?logo=n8n&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white)
+
+### Let's work together
+
+Need an app, an API, an automation or an AI assistant for your team? Tell me about it in the [contact form at atoperez.dev](https://atoperez.dev/#contacto) and I'll get back to you.
 
 ### Elsewhere
 
