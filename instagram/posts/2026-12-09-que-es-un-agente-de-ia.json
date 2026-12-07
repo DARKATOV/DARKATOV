@@ -1,0 +1,7 @@
+{"pilar":"IA explicada","caption":"¿Chatbot o agente de IA? No es lo mismo.\n\nUn chatbot responde. Un agente decide qué hacer, usa herramientas (buscar, leer archivos, llamar a una API) y repite hasta cumplir el objetivo.\n\nPor eso un agente puede hacer trabajo real —y por eso necesita límites claros: permisos mínimos, revisión humana en lo importante y registro de lo que hace.\n\nGuárdalo para cuando alguien te lo pregunte 👇\n\n¿Qué tarea repetitiva delegarías hoy en un agente?","hashtags":"#InteligenciaArtificial #AgentesIA #Automatizacion #Tecnologia #AtoLabs",
+"slides":[
+{"type":"cover","title":"Chatbot","grey":"vs agente de IA","sub":"La diferencia en 4 diapositivas"},
+{"title":"Un chatbot responde","text":"Tú preguntas, él contesta. Fin. No actúa fuera de la conversación."},
+{"title":"Un agente actúa","points":["Recibe un objetivo","Decide los pasos","Usa herramientas: buscar, leer, llamar APIs","Repite hasta cumplirlo"]},
+{"title":"El poder exige límites","points":["Permisos mínimos","Humano revisa lo importante","Registro de cada acción"]},
+{"type":"cta","title":"Guárdalo y compártelo","sub":"Más IA y software claro cada semana → @ato_labs"}]}
